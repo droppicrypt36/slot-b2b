@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Eliminación de Datos - Playhood</title>
+  <style>
+    body { font-family: Arial, sans-serif; max-width: 600px; margin: 40px auto; padding: 20px; line-height: 1.6; color: #333; }
+    h1 { color: #111; }
+  </style>
+</head>
+<body>
+  <h1>Instrucciones para la eliminación de datos</h1>
+  <p>En <strong>Playhood</strong> respetamos tu privacidad. Si deseas eliminar tu cuenta y todos los datos asociados a ella, sigue estos pasos:</p>
+  <ol>
+    <li>Envía un correo electrónico a <strong>droppicrypto@gmail.com</strong>.</li>
+    <li>Indica en el asunto: <strong>"Solicitud de eliminación de datos"</strong>.</li>
+    <li>Incluye el correo electrónico o nombre de usuario con el que te registraste en la aplicación.</li>
+  </ol>
+  <p>Procesaremos tu solicitud y eliminaremos tus datos de forma permanente en un plazo máximo de 7 días hábiles.</p>
+</body>
+</html>
